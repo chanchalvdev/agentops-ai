@@ -1,5 +1,7 @@
 # AgentOps AI
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A production-minded agentic RAG platform that runs fully on local, free models. It covers
 ingestion, hybrid retrieval, grounded answers with validated citations, an execution harness that
 enforces budgets and permissions in code, a custom agent loop, and a LangGraph workflow with
@@ -417,3 +419,7 @@ and the UI on Vercel. Setup, trade-offs and the deploy script: [docs/deployment.
   45 minutes, but the verifier rejects the derived figure). See Results.
 - Tokens spent on failed model calls and on router-internal retries are not counted against the
   token budget (the harness counts calls when attempted, but tokens only from successful replies).
+
+## License
+
+[MIT](LICENSE) © 2026 Chanchal Verma
