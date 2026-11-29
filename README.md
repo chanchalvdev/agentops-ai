@@ -420,6 +420,11 @@ and the UI on Vercel. Setup, trade-offs and the deploy script: [docs/deployment.
 - Tokens spent on failed model calls and on router-internal retries are not counted against the
   token budget (the harness counts calls when attempted, but tokens only from successful replies).
 
+## Contributing
+
+Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md), and report
+vulnerabilities privately as described in [SECURITY.md](SECURITY.md).
+
 ## License
 
 [MIT](LICENSE) © 2026 Chanchal Verma
